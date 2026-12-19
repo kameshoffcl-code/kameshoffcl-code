@@ -10,7 +10,7 @@
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kameshoffcl-code)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamesh-r-702497339/)
 
 ![Profile focus](https://img.shields.io/badge/FOCUS-Software%20Development%20%7C%20AI%20%7C%20Security-0F766E?style=flat-square&labelColor=1E293B)
